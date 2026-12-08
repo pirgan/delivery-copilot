@@ -1,0 +1,55 @@
+{
+  "changeFreeze": { "from": "2026-12-18", "to": "2027-01-04" },
+  "releases": [
+    {
+      "id": "APP-4.2.1",
+      "squad": "App",
+      "kind": "hotfix",
+      "codeFreeze": "2026-11-02",
+      "cab": "2026-11-03",
+      "releaseDate": "2026-11-04",
+      "status": "Testing",
+      "owner": "Aisha Okafor"
+    },
+    {
+      "id": "WEB-R41",
+      "squad": "Web",
+      "kind": "scheduled",
+      "codeFreeze": "2026-11-03",
+      "cab": "2026-11-05",
+      "releaseDate": "2026-11-10",
+      "status": "Testing",
+      "owner": "Tom Becker"
+    },
+    {
+      "id": "APP-4.2.0",
+      "squad": "App",
+      "kind": "scheduled",
+      "codeFreeze": "2026-11-09",
+      "cab": "2026-11-12",
+      "releaseDate": "2026-11-17",
+      "status": "Building",
+      "owner": "Aisha Okafor"
+    },
+    {
+      "id": "WEB-R42",
+      "squad": "Web",
+      "kind": "scheduled",
+      "codeFreeze": "2026-11-17",
+      "cab": "2026-11-19",
+      "releaseDate": "2026-11-24",
+      "status": "Building",
+      "owner": "Tom Becker"
+    },
+    {
+      "id": "WEB-R43",
+      "squad": "Web",
+      "kind": "scheduled",
+      "codeFreeze": "2026-12-01",
+      "cab": "2026-12-03",
+      "releaseDate": "2026-12-08",
+      "status": "Planned",
+      "owner": "Tom Becker"
+    }
+  ]
+}
